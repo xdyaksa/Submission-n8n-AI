@@ -17,23 +17,23 @@ jobs:
           echo "File yang diubah:"
           echo "$CHANGED"
 
-          # 1. Cek wajib ada file .json
+          # 1. Validasi workflow JSON jika file tersebut diunggah ke PR ini.
           JSON_FILES=$(echo "$CHANGED" | grep '\.json$' || true)
-          if [ -z "$JSON_FILES" ]; then
-            echo "❌ Gagal: Belum ada file workflow .json di PR ini!"
-            exit 1
-          fi
-
-          # 2. Cek format JSON valid (tidak rusak/kosong)
-          for f in $JSON_FILES; do
-            python3 -m json.tool "$f" > /dev/null || { echo "❌ File $f bukan JSON valid!"; exit 1; }
-          done
-
-          # 3. Cek wajib ada gambar/screenshot
           IMG_FILES=$(echo "$CHANGED" | grep -iE '\.(png|jpg|jpeg|webp)$' || true)
-          if [ -z "$IMG_FILES" ]; then
-            echo "❌ Gagal: Belum ada file screenshot (.png/.jpg)!"
-            exit 1
+
+          if [ -n "$JSON_FILES" ]; then
+            # 2. Cek format JSON valid (tidak rusak/kosong)
+            for f in $JSON_FILES; do
+              python3 -m json.tool "$f" > /dev/null || { echo "❌ File $f bukan JSON valid!"; exit 1; }
+            done
+
+            # 3. File workflow yang diunggah ke PR harus disertai screenshot.
+            if [ -z "$IMG_FILES" ]; then
+              echo "❌ Gagal: Belum ada file screenshot (.png/.jpg)!"
+              exit 1
+            fi
+          else
+            echo "ℹ️ Tidak ada file workflow .json yang diubah; berkas ini diunggah ke repositori peserta."
           fi
 
           echo "✅ Lolos pengecekan otomatis!"
