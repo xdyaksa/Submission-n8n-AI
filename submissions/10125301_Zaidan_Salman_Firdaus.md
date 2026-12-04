@@ -15,7 +15,7 @@
 | :---: | :--- | :---: | :---: | :---: |
 | **P1** | Pengenalan n8n & Workflow Automation Dasar | [P1_Zaidan_Salman_Firdaus.json](https://github.com/salmannfirdausss/GDGoC-n8n-StudyJam/blob/main/Pertemuan-01/P1_Zaidan_Salman_Firdaus.json) | [P1_Zaidan_Salman_Firdaus.png](https://github.com/salmannfirdausss/GDGoC-n8n-StudyJam/blob/main/Pertemuan-01/P1_Zaidan_Salman_Firdaus.png) | Selesai |
 | **P2** | Webhook Triggers & Data Transformation | [P2_10125301_Zaidan_Salman_Firdaus.json](https://github.com/salmannfirdausss/GDGoC-n8n-StudyJam/blob/main/Pertemuan-02/P2_10125301_Zaidan_Salman_Firdaus.json) | [P2_10125301_Zaidan_Salman_Firdaus.png](https://github.com/salmannfirdausss/GDGoC-n8n-StudyJam/blob/main/Pertemuan-02/P2_10125301_Zaidan_Salman_Firdaus.png) | Selesai |
-| **P3** | Advanced API Integration & Error Handling | - | - | Belum Selesai |
+| **P3** | Advanced API Integration & Error Handling | [P3_10125301_Zaidan Salman Firdaus.json](https://github.com/salmannfirdausss/GDGoC-n8n-StudyJam/blob/main/Pertemuan-03/P3_10125301_Zaidan Salman Firdaus.json) | [P3_10125301_Zaidan Salman Firdaus.png](https://github.com/salmannfirdausss/GDGoC-n8n-StudyJam/blob/main/Pertemuan-03/P3_10125301_Zaidan Salman Firdaus.png) | Belum Selesai |
 | **P4** | AI Agent & LLM Chain Automation di n8n | - | - | Belum Selesai |
 | **P5** | Capstone Final Project: Smart Autonomous AI | - | - | Belum Selesai |
 
